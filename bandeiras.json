@@ -1,0 +1,113 @@
+{
+  "fonte": "https://dadosabertos.aneel.gov.br/dataset/bandeiras-tarifarias",
+  "licenca": "ODbL 1.0 (base derivada de dados da ANEEL)",
+  "geradoEm": "2026-12-17",
+  "acionamentos": [
+    {
+      "mes": "2025-01",
+      "bandeira": "Verde"
+    },
+    {
+      "mes": "2025-02",
+      "bandeira": "Verde"
+    },
+    {
+      "mes": "2025-03",
+      "bandeira": "Verde"
+    },
+    {
+      "mes": "2025-04",
+      "bandeira": "Verde"
+    },
+    {
+      "mes": "2025-05",
+      "bandeira": "Amarela"
+    },
+    {
+      "mes": "2025-06",
+      "bandeira": "Vermelha P1"
+    },
+    {
+      "mes": "2025-07",
+      "bandeira": "Vermelha P1"
+    },
+    {
+      "mes": "2025-08",
+      "bandeira": "Vermelha P2"
+    },
+    {
+      "mes": "2025-09",
+      "bandeira": "Vermelha P2"
+    },
+    {
+      "mes": "2025-10",
+      "bandeira": "Vermelha P1"
+    },
+    {
+      "mes": "2025-11",
+      "bandeira": "Vermelha P1"
+    },
+    {
+      "mes": "2025-12",
+      "bandeira": "Amarela"
+    },
+    {
+      "mes": "2026-01",
+      "bandeira": "Verde"
+    },
+    {
+      "mes": "2026-02",
+      "bandeira": "Verde"
+    },
+    {
+      "mes": "2026-03",
+      "bandeira": "Verde"
+    },
+    {
+      "mes": "2026-04",
+      "bandeira": "Verde"
+    },
+    {
+      "mes": "2026-05",
+      "bandeira": "Amarela"
+    },
+    {
+      "mes": "2026-06",
+      "bandeira": "Amarela"
+    },
+    {
+      "mes": "2026-07",
+      "bandeira": "Amarela"
+    },
+    {
+      "mes": "2026-08",
+      "bandeira": "Amarela"
+    },
+    {
+      "mes": "2026-09",
+      "bandeira": "Amarela"
+    },
+    {
+      "mes": "2026-10",
+      "bandeira": "Verde"
+    },
+    {
+      "mes": "2026-11",
+      "bandeira": "Verde"
+    },
+    {
+      "mes": "2026-12",
+      "bandeira": "Verde"
+    }
+  ],
+  "adicionais": {
+    "vigenciaDesde": "2024-04-01",
+    "resolucao": "REH nº 3.306/2024",
+    "porKwh": {
+      "Verde": 0.0,
+      "Amarela": 0.018850000000000002,
+      "Vermelha P1": 0.04463,
+      "Vermelha P2": 0.07876999999999999
+    }
+  }
+}
