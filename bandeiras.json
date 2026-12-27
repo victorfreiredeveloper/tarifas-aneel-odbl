@@ -1,7 +1,7 @@
 {
   "fonte": "https://dadosabertos.aneel.gov.br/dataset/bandeiras-tarifarias",
   "licenca": "ODbL 1.0 (base derivada de dados da ANEEL)",
-  "geradoEm": "2026-12-17",
+  "geradoEm": "2026-12-25",
   "acionamentos": [
     {
       "mes": "2025-01",
@@ -97,6 +97,10 @@
     },
     {
       "mes": "2026-12",
+      "bandeira": "Verde"
+    },
+    {
+      "mes": "2027-01",
       "bandeira": "Verde"
     }
   ],
